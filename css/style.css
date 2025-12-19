@@ -1,0 +1,355 @@
+.work1{
+    width: 1440px;
+    height: 813px;
+}
+.work2{
+    background-color: #FFFFFF;
+    width: 796px;
+    height: 608px;
+    top: 103px;
+    left: 49px;
+    border-top-left-radius: 20px;
+    border-bottom-left-radius: 20px;
+    position: absolute;
+}
+.work3{
+    width: 659px;
+    height: 146px;
+    font-size: 60px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #5C5F82;
+    text-transform: uppercase;
+    margin-left: 20px;
+}
+.work4{
+    width: 679px;
+    height: 120px;
+    font-size: 18px;
+    line-height: 28px;
+    letter-spacing: 0%;
+    color: #707396;
+    margin-left: 20px;
+}
+.work5{
+    width: 678px;
+    height: 76px;
+    top: 467px;
+    left: 70px;
+    border-radius: 4px;
+    padding: 10px;
+    gap: 10px;
+    background-color: #FFD294;
+    margin-left: 30px;
+    margin-top: 60px;
+}
+.work6{
+    width: 658px;
+    height: 56px;
+    font-size: 18px;
+    letter-spacing: 0%;
+    line-height: 28px;
+    color: #707396;
+}
+.work7{
+    display: flex;
+    gap: 20px;
+}
+.work8{
+    width: 539px;
+    height: 608px;
+    top: 103px;
+    left: 863px;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+    border: 1px;
+    background-image: linear-gradient(#90909033,#FFFFFFCC);
+    position: absolute;
+}
+.work9{
+    display: flex;
+    gap: 80px;
+}
+.work11{
+    width: 71px;
+    height: 24px;
+    font-size: 18px;
+    line-height: 24px;
+    letter-spacing: 0%;
+    text-transform: uppercase;
+    color: #FFFFFF;
+}
+.work10{
+    width: 64px;
+    height: 28px;
+    font-size: 18px;
+    color: #FFFFFF;
+    line-height: 28px;
+    letter-spacing: 0%;
+}
+.work11{
+    width: 400px;
+    height: 17px;
+    font-size: 14px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #FFFFFF;
+}
+.work12{
+    margin-left: 50px;
+}
+.work13{
+    width: 71px;
+    height: 24px;
+    font-size: 18px;
+    line-height: 24px;
+    letter-spacing: 0%;
+    color: #FFFFFF;
+    text-transform: uppercase;
+    margin-left: 80px;
+}
+.work14{
+ width: 200px;
+    color: white;
+    margin-left: 25px;
+}
+.work15{
+    width: 78px;
+    height: 24px;
+    font-size: 18px;
+    letter-spacing: 0%;
+    line-height:24px ;
+    color: #FFFFFF;
+    text-transform: uppercase;
+    border-color: white;
+}
+.work15:visited{
+    background-color: white;
+}
+.work16{
+    width: 400px;
+    height: 44px;
+    border-radius: 10px;
+    border: 1px;
+    gap: 10px;
+    padding-left:14px ;
+    padding-bottom: 10px;
+    padding-right:14px ;
+    padding-top: 10px;
+    background-color: #FFFFFF;
+}
+.work17{
+    width: 396px;
+    height: 22px;
+    font-size: 14px;
+    line-height: 22px;
+    letter-spacing: -1%;
+    color: #FFFFFF;
+
+}
+.work18{
+    width: 400px;
+    height: 44px;
+    border-radius: 20px;
+    gap: 10px;
+    background-color: #9846BB;
+    padding-left: 24px;
+    padding-bottom: 10px;
+    padding-right:24px ;
+    padding-top: 10px;
+    margin-top: 20px;
+}
+.work19{
+    width: 63px;
+  height: 20px;
+  font-size: 16px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-transform: uppercase;
+  color: #FFFFFF;
+  padding-left: 180px;
+}
+.work20{
+    width: 400px;
+    height: 22px;
+    font-size: 14px;
+    line-height: 22px;
+    letter-spacing: -1%;
+    color: #FFFFFF;
+    text-align: center;
+   padding-left: 80px;
+}
+.work21{
+    display: flex;
+    gap: 40px;
+    margin-left: 5px;
+}
+.work22{
+    background-color: #FFFFFF;
+    width: 117.33px;
+    height: 48px;
+    border-radius: 20px;
+    padding-left: 16px;
+    padding-bottom:12px ;
+    padding-right:16px ;
+    padding-top: 12px;
+    gap: 10px;
+}
+.work23{
+    width: 24px;
+    height: 24px;
+    margin-left: 45px;
+    margin-top: 10px;
+}
+.work24{
+    width: 101px;
+    height: 17px;
+    font-size: 14px;
+    color: #FFFFFF;
+    line-height: 100%;
+    letter-spacing: 0%;
+}
+.work25{
+    width: 173px;
+    height: 22px;
+    font-size: 14px;
+    line-height: 22px;
+    letter-spacing: -1%;
+    color: #FFFFFF;
+    margin-left: 200px;
+}
+.work26{
+    width: 1440px;
+    height:966px ;
+}
+.work27{
+    width: 796px;
+    height: 880px;
+    top: 42px;
+    left: 49px;
+    border-top-left-radius: 20px;
+    border-bottom-left-radius: 20px;
+    background-color: #FFFFFF;
+    position: absolute;
+}
+.work28{
+    width: 659px;
+    height: 146px;
+    font-size: 60px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #5C5F82;
+    text-transform: uppercase;
+}
+.work29{
+    width: 669px;
+    height: 120px;
+    font-size: 18px;
+    line-height: 28px;
+    letter-spacing: 0%;
+    color: #707396;
+}
+.work30{
+    background-color: #FFD294;
+    width: 678px;
+    height: 76px;
+    top: 759px;
+    left: 59px;
+    border-radius: 4px;
+    gap: 10px;
+    padding: 10px;
+   margin-top: 300px;
+}
+.work31{
+    margin-left: 30px;
+}
+.work32{
+    background-image: linear-gradient(#90909033,#FFFFFFCC);
+    width: 539px;
+    height: 882px;
+    top: 42px;
+    left: 853px;
+    border: 1px;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+    position: absolute;
+    margin-left: 30px;
+}
+.work33{
+    width: 78px;
+    height: 24px;
+    font-size: 18px;
+    line-height: 24px;
+    letter-spacing: 0%;
+    color: #FFFFFF;
+    text-transform: uppercase;
+   margin-left: 30px;
+
+}
+.work34{
+width: 71px;
+height: 24px;
+font-size: 18px;
+line-height: 24px;
+letter-spacing: 0%;
+color: #FFFFFF;
+text-transform: uppercase;
+ margin-left: 100px;
+    
+}
+.work35{
+    display: flex;
+    gap: 100px;
+}
+.work36{
+    width: 200px;
+}
+.work37{
+    width: 113px;
+    height: 28px;
+    font-size: 18px;
+    line-height: 28px;
+    letter-spacing: 0%;
+    color: #FFFFFF;
+}
+.work38{
+    width: 400px;
+    height: 44px;
+    border-radius: 10px;
+    border: 1px;
+    gap: 10px;
+    padding-left:14px ;
+    padding-bottom: 10px;
+    padding-right: 14px;
+    padding-top: 10px;
+}
+.work39{
+    width: 400px;
+    height: 28px;
+    font-size: 12px;
+    line-height: 14px;
+    letter-spacing: -1%;
+    color: #FFFFFF;
+}
+.work40{
+    margin-left: 40px;
+    margin-top: -35px;
+    
+}
+.work41{
+    background-color: #00000033;
+    width: 400px;
+    height: 38px;
+    border-radius: 4px;
+    padding: 8px;
+    gap: 24px;
+
+}
+.work42{
+    width: 400px;
+    height: 17px;
+    font-size: 14px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #FFFFFF;
+}
